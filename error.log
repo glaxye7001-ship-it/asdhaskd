@@ -1,0 +1,77 @@
+[19-Nov-2025 09:27:29 UTC] Sipay 3D Başarısız: Test işlemi için tanımlı olmayan kart
+[19-Nov-2025 09:38:24 UTC] PHP Parse error:  syntax error, unexpected ' ' (T_STRING) in C:\wamp64\www\app\Views\odeme\index.php on line 232
+[19-Nov-2025 09:41:22 UTC] PHP Notice:  Constant APP_URL already defined in C:\wamp64\www\app\Views\odeme\index.php on line 48
+[19-Nov-2025 09:41:22 UTC] PHP Stack trace:
+[19-Nov-2025 09:41:22 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:41:22 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:41:22 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:41:22 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:41:22 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:41:22 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:41:22 UTC] PHP   7. define() C:\wamp64\www\app\Views\odeme\index.php:48
+[19-Nov-2025 09:41:41 UTC] PHP Notice:  Constant APP_URL already defined in C:\wamp64\www\app\Views\odeme\index.php on line 48
+[19-Nov-2025 09:41:41 UTC] PHP Stack trace:
+[19-Nov-2025 09:41:41 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:41:41 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:41:41 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:41:41 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:41:41 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:41:41 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:41:41 UTC] PHP   7. define() C:\wamp64\www\app\Views\odeme\index.php:48
+[19-Nov-2025 09:42:52 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 163
+[19-Nov-2025 09:42:52 UTC] PHP Stack trace:
+[19-Nov-2025 09:42:52 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:42:52 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:42:52 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:42:52 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:42:52 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:42:52 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:43:43 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 179
+[19-Nov-2025 09:43:43 UTC] PHP Stack trace:
+[19-Nov-2025 09:43:43 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:43:43 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:43:43 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:43:43 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:43:43 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:43:43 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:55:06 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 20
+[19-Nov-2025 09:55:06 UTC] PHP Stack trace:
+[19-Nov-2025 09:55:06 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:55:06 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:55:06 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:55:06 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:55:06 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 20
+[19-Nov-2025 09:55:06 UTC] PHP Stack trace:
+[19-Nov-2025 09:55:06 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:55:06 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:55:06 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:55:06 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:55:06 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 20
+[19-Nov-2025 09:55:06 UTC] PHP Stack trace:
+[19-Nov-2025 09:55:06 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:55:06 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:55:06 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:55:06 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:55:06 UTC] PHP Notice:  Undefined variable: csrfToken in C:\wamp64\www\app\Views\odeme\index.php on line 20
+[19-Nov-2025 09:55:06 UTC] PHP Stack trace:
+[19-Nov-2025 09:55:06 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:55:06 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:55:06 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   4. App\Controllers\OdemeController->index() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:06 UTC] PHP   5. App\Core\View::render() C:\wamp64\www\app\Controllers\OdemeController.php:73
+[19-Nov-2025 09:55:06 UTC] PHP   6. require() C:\wamp64\www\app\Core\View.php:69
+[19-Nov-2025 09:55:49 UTC] PHP Notice:  Undefined index: odeme_yontemi in C:\wamp64\www\app\Models\Siparis.php on line 85
+[19-Nov-2025 09:55:49 UTC] PHP Stack trace:
+[19-Nov-2025 09:55:49 UTC] PHP   1. {main}() C:\wamp64\www\index.php:0
+[19-Nov-2025 09:55:49 UTC] PHP   2. App\Core\Router->dispatch() C:\wamp64\www\index.php:345
+[19-Nov-2025 09:55:49 UTC] PHP   3. call_user_func_array:{C:\wamp64\www\app\Core\Router.php:139}() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:49 UTC] PHP   4. App\Controllers\OdemeController->placeOrder() C:\wamp64\www\app\Core\Router.php:139
+[19-Nov-2025 09:55:49 UTC] PHP   5. App\Models\Siparis->create() C:\wamp64\www\app\Controllers\OdemeController.php:115
+[19-Nov-2025 09:55:49 UTC] Sipariş oluşturma hatası (Transaction Rollback): SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'odeme_yontemi' cannot be null
+[19-Nov-2025 10:04:57 UTC] Sipay 3D Başarısız: The invoice id already processed
